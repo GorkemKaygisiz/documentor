@@ -4,6 +4,7 @@ from langchain_ollama import OllamaEmbeddings
 from langchain_community.vectorstores import Chroma
 
 
+
 pdf_path ='data'
 loader = PyPDFDirectoryLoader(pdf_path)
 documents = loader.load()
